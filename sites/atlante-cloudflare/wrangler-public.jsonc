@@ -1,0 +1,7 @@
+{
+  "name": "atlante-investimenti",
+  "compatibility_date":"2026-03-01",
+  "workers_dev":true,
+  "preview_urls":false,
+  "assets":{"directory":"dist/client","not_found_handling":"none"}
+}

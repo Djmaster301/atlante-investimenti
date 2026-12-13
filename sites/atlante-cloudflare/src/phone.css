@@ -1,0 +1,94 @@
+.dock { display:none }
+.splash { padding:24px;text-align:center;min-height:100dvh;color:#102d34 }
+.splash progress { accent-color:#007861;width:130px;height:7px }
+.splash small {font-size:13px}
+.phone-status {display:flex;align-items:center;justify-content:space-between;font-size:13px;margin-top:-12px;gap:6px;color:#425f64}
+.phone-status>span,.phone-status>button {display:flex;align-items:center;gap:6px}
+.phone-status>span>svg {color:#08806a}
+.phone-status>button {min-height:40px;color:var(--green);font-weight:650;padding:0 6px}
+.phone-status dialog {font-size:15px}
+.phone-status .modalbody p,.phone-transfers .modalbody p {margin:12px 0 18px}
+.phone-transfers>p {line-height:1.55}
+.file-pick {position:relative;overflow:hidden;cursor:pointer}
+.file-pick:focus-within {outline:3px solid #65b5b4}
+.file-pick input {position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.transfer-options {padding:16px;margin:17px 0;background:#f1f8f6;border-radius:12px}
+.transfer-options fieldset {border:0;margin:0;padding:0}
+.transfer-options legend {padding:0;font-weight:650}
+.transfer-options label {display:flex;align-items:baseline;gap:8px;margin:10px 0;font-size:14px}
+.transfer-options input {flex-shrink:0;accent-color:var(--green)}
+@media screen and (max-width:1030px) {
+  .dock {position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:5px max(5px,env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(5px,env(safe-area-inset-left));z-index:9;background:#fff;border-top:1px solid #dce5e6;box-shadow:0 -4px 24px #102d3409}
+  .dock button {height:56px;display:grid;place-items:center;align-content:center;gap:4px;color:#536972;font-weight:540;font-size:clamp(10px,2.85vw,12px);border-radius:14px}
+  .dock button[aria-current] {background:#e5f6ef;color:#00634f;font-weight:700}
+  .toast {bottom:calc(80px + env(safe-area-inset-bottom))}
+  main {padding:calc(17px + env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) calc(90px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+  aside {padding-top:calc(15px + env(safe-area-inset-top));padding-bottom:calc(15px + env(safe-area-inset-bottom));width:min(300px,85vw);padding-left:max(15px,env(safe-area-inset-left))}
+  aside .navitem {min-height:43px;flex-shrink:0;font-size:15px}
+  aside .navgroup {font-size:12px}
+  .shell header .cluster:first-child {gap:10px}
+  .shell header h1 {font-size:clamp(18px,5.1vw,22px)}
+  .shell header .day {font-size:12px}
+  .actions .iconbtn, .actions .quick {min-width:40px;min-height:42px}
+  .actions .quick svg {width:19px;height:19px}
+  .shell .btn,.shell .secondary {min-height:42px;font-size:14px}
+  .shell input:not([type=checkbox],[type=range],[type=file],[type=radio]),.shell select,.shell textarea {font-size:16px;min-height:42px}
+  .shell .hint,.shell .soft,.shell .small {font-size:13px}
+  .shell .chips button {font-size:13px;min-height:37px}
+  .shell .tabs button {min-height:34px;font-size:12px}
+  .shell .modalbody .close {width:40px;height:40px}
+  .shell .instrument {min-height:42px}
+  .shell button,.shell textarea,.shell input,.shell select {touch-action:manipulation}
+  .shell .tablewrap {overscroll-behavior-x:contain}
+  .shell .tiles {margin-top:-6px}
+  .shell footer {font-size:12px}
+}
+@media (max-width:560px){
+  :root {font-size:14px}
+  .shell header {margin-bottom:13px}
+  .shell header .day {font-size:11px}
+  .shell header .actions {gap:4px}
+  .shell .tile.card {gap:14px}
+  .shell .tileprice {font-size:17px}
+  .shell .phone-status {margin-top:-8px}
+  .shell .tile .cluster>div {min-width:0}
+  .shell .tile small {font-size:11.5px}
+  .shell .brandmark {border-radius:11px}
+}
+@media (max-width:375px){
+  .brandmark {display:none}
+  .shell .tileprice {font-size:15px}
+  .shell .tile .spark {width:34%}
+  .shell header .actions {gap:2px}
+  .shell .tile.card {padding:12px 9px}
+}
+@media print{.phone-status,.dock{display:none}}
+
+.phone-transfers>p:not(.hint),.phone-status dialog p {font-size:16px}
+.phone-transfers>.hint {font-size:14px}
+.shell .phone-transfers .btn,.shell .phone-transfers .secondary {margin-top:5px}
+.shell select {appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23516c72' stroke-width='1.6' d='m4 6 4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;padding-right:32px}
+@media screen and (max-width:560px){
+  .shell .tile small,.shell header .day {font-size:12px}
+  .shell .tile .cluster {align-items:start}
+  .shell .tile.card {justify-content:space-between}
+  .dock button {font-size:12px;letter-spacing:-.03em}
+  .phone-status {font-size:14px}
+}
+@media screen and (max-width:370px){
+  .dock button {font-size:11px}
+  .shell header .day {font-size:11px}
+}
+.link-bar {width:100%;display:flex;align-items:center;text-align:left;gap:10px;padding:12px 14px;min-height:44px;background:#e1f3eb;border:1px solid #cce9df;color:#075e4e;border-radius:12px;font-size:14px;font-weight:600;margin:-5px 0 7px}
+.link-bar.delayed {color:#824908;background:#fff3df;border-color:#f6d9ac}
+.link-bar svg {flex-shrink:0}
+.link-bar b {margin-left:auto;font-size:13px;font-weight:650}
+.link-card h2 {display:flex;align-items:center;gap:8px}
+.link-card input {width:100%}
+.link-card label {display:grid;gap:6px;margin:12px 0}
+.link-card p:not(.hint) {font-size:16px}
+.link-card .hint {font-size:14px}
+.link-card dl div {display:flex;gap:8px;justify-content:space-between;margin:9px 0;flex-wrap:wrap}
+.link-card dd {margin:0;font-weight:650}
+.link-card .cluster {margin:10px 0}
+.shell:has(.link-bar) .phone-status {margin-top:0}

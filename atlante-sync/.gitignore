@@ -1,0 +1,11 @@
+node_modules/
+*.log
+*.plist
+config.json
+push-*.json
+bridge-state.json
+bridge.lock
+status.json
+.push-run/
+__pycache__/
+.DS_Store
