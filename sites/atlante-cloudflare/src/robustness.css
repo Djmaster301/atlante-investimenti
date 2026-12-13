@@ -1,0 +1,110 @@
+.atl-lab .rb-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.atl-lab .rb-pair > div {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #edf6f3;
+}
+.atl-lab .rb-pair > div + div {
+  background: #f3f5f7;
+}
+.atl-lab .rb-pair strong {
+  display: block;
+  font-size: 24px;
+  letter-spacing: -0.7px;
+  margin: 4px 0 0;
+}
+.atl-lab .rb-pair p {
+  margin-bottom: 0;
+}
+.atl-lab .rb-window {
+  border-top: 1px solid var(--ll);
+  padding-top: 16px;
+  margin-top: 15px;
+}
+.atl-lab .rb-status {
+  border-radius: 7px;
+  padding: 4px 9px;
+  font-size: 11px;
+  background: #fbf5e9;
+  color: #755124;
+}
+.atl-lab .rb-status.complete {
+  background: #edf6f3;
+  color: var(--lg);
+}
+.atl-lab .rb-reason {
+  color: #755124;
+}
+.atl-lab .rb-window summary {
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--lg);
+  margin-top: 6px;
+}
+.atl-lab .rb-line {
+  display: grid;
+  grid-template-columns: 63px repeat(3, minmax(85px, 1fr)) minmax(140px, 2fr);
+  gap: 9px;
+  font-size: 13px;
+  align-items: center;
+  text-align: right;
+  padding: 5px 0;
+}
+.atl-lab .rb-line > :first-child {
+  text-align: left;
+}
+.atl-lab .rb-heading {
+  margin-top: 7px;
+  font-size: 11px;
+  color: var(--lm);
+}
+.atl-lab .rb-heading > span:last-child {
+  text-align: center;
+}
+.atl-lab .rb-track {
+  position: relative;
+  height: 9px;
+  border-radius: 3px;
+  background: #f3f5f7;
+  margin-left: 12px;
+}
+.atl-lab .rb-track:before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -3px;
+  bottom: -3px;
+  width: 1px;
+  background: #8d9da4;
+}
+.atl-lab .rb-track div {
+  position: absolute;
+  height: 100%;
+  border-radius: 2px;
+}
+@media (max-width: 760px) {
+  .atl-lab .rb-pair {
+    grid-template-columns: 1fr;
+  }
+  .atl-lab .rb-line {
+    grid-template-columns: 0.75fr repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    font-size: 12px;
+  }
+  .atl-lab .rb-heading {
+    font-size: 11px;
+  }
+  .atl-lab .rb-heading > span:last-child {
+    display: none;
+  }
+  .atl-lab .rb-track {
+    grid-column: 1/-1;
+    margin: 2px 0 5px;
+    height: 6px;
+  }
+}

@@ -1,0 +1,40 @@
+html.curtained #root,html.curtained dialog {visibility:hidden!important}
+html.curtained body:before {content:'Atlante';position:fixed;inset:0;display:grid;place-content:center;background:#102d34;color:white;font-size:26px;font-weight:650}
+.lockscreen {margin:0;max-width:none;min-height:100vh;min-height:100dvh;background:#102d34;color:white;padding:calc(30px + env(safe-area-inset-top)) 22px calc(22px + env(safe-area-inset-bottom));display:grid;place-items:center}
+.lockscreen article {width:min(100%,345px);text-align:center}
+.lockscreen h1 {margin-top:12px;font-size:32px;letter-spacing:-1px;color:white}
+.lockscreen p,.lockscreen label {color:#daf2ea;font-size:15px;line-height:1.55}
+.lockscreen p svg {vertical-align:-2px;margin-right:4px}
+.lockscreen form,.feature-panel form {display:grid;gap:14px;min-width:0;margin-top:20px}
+.lockscreen form .btn {width:100%;height:50px;background:#a4f0cf;color:#10342d;font-size:16px}
+.lockscreen form .plain {color:#c3e9db;height:44px;font-size:15px}
+.lockscreen label,.feature-panel form label {display:grid;gap:9px}
+.lockscreen form input {font-size:16px;color:#162d32}
+.lockscreen .lock-print {padding:14px;color:#a4f0cf}
+.lockscreen [role="alert"] {color:#ffe1b5}
+.feature-title {display:flex;align-items:center;gap:10px}
+.feature-title>div {min-width:0;flex:1}
+.feature-title h2 {margin:0;font-size:17px}
+.feature-title small {font-size:13px;margin:3px 0 0;line-height:1.3}
+.feature-panel .feature-icon {background:#e2f5ee;color:#066c59;display:grid;place-items:center;min-width:42px;width:42px;height:42px;border-radius:13px}
+.feature-panel p,.feature-panel label {font-size:15px;line-height:1.5}
+.feature-panel p {margin:12px 0 0}
+.feature-panel .plain {min-height:38px;font-size:14px}
+.feature-panel fieldset {border:0;padding:0;min-width:0;display:grid;gap:6px;margin:16px 0}
+.feature-panel legend {margin-bottom:6px;font-weight:650;font-size:15px;padding:0}
+.feature-panel .feature-check,.feature-panel form .feature-check {display:flex;align-items:center;gap:12px;min-height:40px;font-weight:500;cursor:pointer}
+.feature-panel input[type=checkbox]{width:21px;height:21px;flex-shrink:0;accent-color:#066c59}
+.feature-panel .rescue {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:7px;padding:14px 12px;border-radius:12px;background:#edf5f4}
+.feature-panel .rescue code {line-height:1.65;font-size:16px;max-width:22ch;user-select:all;-webkit-user-select:all}
+.feature-panel form p,.feature-panel form h3 {margin:0}
+.feature-panel .notice {overflow-wrap:anywhere}
+@media (max-width:375px){
+  .feature-title {flex-wrap:wrap}
+  .feature-title .secondary {padding:6px 9px}
+  .feature-title small {font-size:12px}
+  .feature-title .feature-icon{display:none}
+}
+.update-row {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.update-row .secondary {min-height:44px}
+.push-panel .feature-check {min-height:44px}
+.push-panel [role=status]:empty {display:none}

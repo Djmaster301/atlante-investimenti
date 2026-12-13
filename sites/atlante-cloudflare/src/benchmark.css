@@ -1,0 +1,135 @@
+.bm .bm-line {
+  margin-top: 17px;
+}
+.bm .bm-line .hint {
+  margin: 0;
+}
+.bm .bm-metrics {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.bm .bm-metrics b {
+  font-size: 18px;
+  margin: 5px 0;
+}
+.bm .bm-controls {
+  display: grid;
+  grid-template-columns: minmax(210px, 1.8fr) minmax(165px, 1fr) minmax(145px, 0.8fr) auto;
+  align-items: end;
+  gap: 12px;
+  margin: 16px 0;
+}
+.bm .bm-controls label {
+  font-size: 12px;
+  min-width: 0;
+  color: var(--soft);
+}
+.bm .bm-controls label:not(.check) {
+  display: grid;
+  gap: 5px;
+}
+.bm .bm-controls .check {
+  min-height: 38px;
+  white-space: nowrap;
+  gap: 6px;
+  color: var(--ink);
+}
+.bm .bm-controls :is(select, input) {
+  color: var(--ink);
+}
+.bm .bm-controls input:disabled {
+  opacity: 0.55;
+}
+.bm .bm-scroll {
+  max-height: 390px;
+}
+.bm .bm-table thead th {
+  position: sticky;
+  top: 0;
+}
+.bm .bm-table :is(td, th):nth-child(n + 4) {
+  text-align: right;
+}
+.bm .bm-request {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.bm .bm-request + .bm-request {
+  margin-top: 5px;
+}
+.bm details {
+  margin-top: 14px;
+}
+.bm summary {
+  color: var(--green);
+  font-size: 12.5px;
+  font-weight: 560;
+  cursor: pointer;
+}
+.bm details p {
+  font-size: 12px;
+}
+@media (max-width: 1130px) {
+  .bm .bm-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .bm .bm-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 820px) {
+  .bm .bm-table,
+  .bm .bm-table tbody {
+    display: block;
+    width: 100%;
+  }
+  .bm .bm-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .bm .bm-table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 11px 6px;
+    padding: 12px 0;
+    border-top: 1px solid var(--rule);
+  }
+  .bm .bm-table tbody td {
+    padding: 0;
+    border: 0;
+    text-align: left;
+    font-size: 12px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .bm .bm-table tbody td:first-child {
+    grid-column: span 2;
+  }
+  .bm .bm-table tbody td:nth-child(odd):not(:first-child) {
+    text-align: right;
+  }
+  .bm .bm-table tbody td[data-field]::before {
+    content: attr(data-field);
+    display: block;
+    font-size: 11px;
+    color: var(--soft);
+    margin-bottom: 3px;
+  }
+}
+@media (max-width: 560px) {
+  .bm .bm-controls label:first-child,
+  .bm .bm-controls .check {
+    grid-column: span 2;
+  }
+  .bm .bm-controls .check {
+    min-height: 28px;
+  }
+  .bm .bm-metrics b {
+    font-size: 15px;
+  }
+}

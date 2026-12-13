@@ -1,0 +1,18 @@
+{
+ "id":"/",
+ "start_url":"/",
+ "scope":"/",
+ "name":"Atlante · Investimenti",
+ "short_name":"Atlante",
+ "description":"Analisi dei mercati in euro e portafoglio virtuale sul dispositivo",
+ "display":"standalone",
+ "theme_color":"#102d34",
+ "background_color":"#f4f7f7",
+ "lang":"it",
+ "icons":[
+  {"src":"/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+  {"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+  {"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ],
+ "shortcuts":[{"name":"Mercati","url":"/#scanner"},{"name":"Portafoglio","url":"/#portfolio"},{"name":"Riepilogo","url":"/#brief"}]
+}
